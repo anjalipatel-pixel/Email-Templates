@@ -1,8 +1,8 @@
-<p style="font-size:32px;font-family:Google Sans, sans-serif;color:#1A73E8;padding:15px 22px 0 22px;text-align:center;line-height:40px;font-weight:700;margin:0;">{{no of categories submitted}} of your {{total number of categories}}</p>
+<p style="font-size:32px;font-family:Google Sans, sans-serif;color:#1A73E8;padding:15px 22px 0 22px;text-align:center;line-height:40px;font-weight:700;margin:0;">{SYNCED_CATEGORIES} of your {TOTAL_CATEGORIES}</p>
 
 <p style="font-size:32px;font-family:Google Sans, sans-serif;color:#303030;padding:0 32px 0 32px;text-align:center;line-height:40px;font-weight:700;margin:0;">WooCommerce categories are synced as Facebook sets</p>
 
-<p style="font-size:16px;font-family:Google Sans, sans-serif;color:#202124;line-height:24px;padding:8px 18px 20px;text-align:center;margin:0;">We&#39;ve submitted the categories you selected from <a href="{SHOP_DOMAIN}" style="color:#1A73E8;"><strong>{{store_name}}</strong></a> to your Meta catalog as <span style="color:#1A73E8;"><strong>product sets</strong></span>. Here&#39;s the status of the categories submitted to Meta catalog.</p>
+<p style="font-size:16px;font-family:Google Sans, sans-serif;color:#202124;line-height:24px;padding:8px 18px 20px;text-align:center;margin:0;">We&#39;ve submitted the categories you selected from <a href="{SHOP_DOMAIN}" style="color:#1A73E8;"><strong>{STORE_NAME}</strong></a> to your Meta catalog as <span style="color:#1A73E8;"><strong>product sets</strong></span>. Here&#39;s the status of the categories submitted to Meta catalog.</p>
 
 <p style="font-size:16px;font-family:Google Sans, sans-serif;font-weight:700;margin-top:16px;margin-bottom:0;padding:0 22px;">SUBMISSION STATUS</p>
 
@@ -45,19 +45,19 @@
 							<tbody>
 								<tr>
 									<td align="center" style="padding:0 4px;font-family:'Google Sans',Arial,Helvetica,sans-serif;" valign="top" width="25%">
-									<p style="margin:0;font-size:24px;line-height:30px;font-weight:700;color:#303030;">40</p>
+									<p style="margin:0;font-size:24px;line-height:30px;font-weight:700;color:#303030;">{TOTAL_CATEGORIES}</p>
 									<p style="margin:4px 0 0;font-size:14px;color:#5F6368;">Total categories</p>
 									</td>
 									<td align="center" style="padding:0 4px;font-family:'Google Sans',Arial,Helvetica,sans-serif;" valign="top" width="25%">
-									<p style="margin:0;font-size:24px;line-height:30px;font-weight:700;color:#1E8E3E;">34</p>
+									<p style="margin:0;font-size:24px;line-height:30px;font-weight:700;color:#1E8E3E;">{SYNCED_CATEGORIES}</p>
 									<p style="margin:4px 0 0;font-size:14px;color:#5F6368;"><span style="color:#34A853;">&#9679;</span> Submitted</p>
 									</td>
 									<td align="center" style="padding:0 4px;font-family:'Google Sans',Arial,Helvetica,sans-serif;" valign="top" width="25%">
-									<p style="margin:0;font-size:24px;line-height:30px;font-weight:700;color:#F29900;">4</p>
+									<p style="margin:0;font-size:24px;line-height:30px;font-weight:700;color:#F29900;">{EXCLUDED_CATEGORIES}</p>
 									<p style="margin:4px 0 0;font-size:14px;color:#5F6368;"><span style="color:#FBBC04;">&#9679;</span> Excluded</p>
 									</td>
 									<td align="center" style="padding:0 4px;font-family:'Google Sans',Arial,Helvetica,sans-serif;" valign="top" width="25%">
-									<p style="margin:0;font-size:24px;line-height:30px;font-weight:700;color:#D93025;">2</p>
+									<p style="margin:0;font-size:24px;line-height:30px;font-weight:700;color:#D93025;">{FAILED_CATEGORIES}</p>
 									<p style="margin:4px 0 0;font-size:14px;color:#5F6368;"><span style="color:#EA4335;">&#9679;</span> With error</p>
 									</td>
 								</tr>
@@ -89,15 +89,15 @@
 				<tbody>
 					<tr>
 						<td style="padding:14px 16px;font-family:'Google Sans',Arial,Helvetica,sans-serif;font-size:16px;color:#5F6368;">Store name</td>
-						<td align="right" style="padding:14px 16px;font-family:'Google Sans',Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;color:#202124;">{{store_name}}</td>
+						<td align="right" style="padding:14px 16px;font-family:'Google Sans',Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;color:#202124;">{STORE_NAME}</td>
 					</tr>
 					<tr>
 						<td style="padding:14px 16px;font-family:'Google Sans',Arial,Helvetica,sans-serif;font-size:16px;color:#5F6368;border-top:1px solid #d9d9d9;">Business Manager</td>
-						<td align="right" style="padding:14px 16px;font-family:'Google Sans',Arial,Helvetica,sans-serif;font-size:16px;color:#202124;border-top:1px solid #d9d9d9;"><strong>{{business_manager_name}}</strong> <span style="color:#5F6368;">(ID: {{business_manager_id}})</span></td>
+						<td align="right" style="padding:14px 16px;font-family:'Google Sans',Arial,Helvetica,sans-serif;font-size:16px;color:#202124;border-top:1px solid #d9d9d9;"><strong>{FB_BUSINESS_NAME}</strong> <span style="color:#5F6368;">(ID: {FB_BUSINESS_ID})</span></td>
 					</tr>
 					<tr>
 						<td style="padding:14px 16px;font-family:'Google Sans',Arial,Helvetica,sans-serif;font-size:16px;color:#5F6368;border-top:1px solid #d9d9d9;">Catalog ID</td>
-						<td align="right" style="padding:14px 16px;font-family:'Google Sans',Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;color:#202124;border-top:1px solid #d9d9d9;">{{catalog_id}}</td>
+						<td align="right" style="padding:14px 16px;font-family:'Google Sans',Arial,Helvetica,sans-serif;font-size:16px;font-weight:700;color:#202124;border-top:1px solid #d9d9d9;">{CATALOG_ID}</td>
 					</tr>
 				</tbody>
 			</table>

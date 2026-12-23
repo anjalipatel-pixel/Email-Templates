@@ -1,0 +1,76 @@
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="scrollbar-width: thin; border-collapse: collapse; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: -webkit-standard; text-decoration-thickness: auto; text-decoration-style: solid;" width="100%">
+	<tbody style="scrollbar-width: thin;">
+		<tr style="scrollbar-width: thin;">
+			<td align="center" class="px" style="scrollbar-width: thin; padding: 36px 40px 0px; text-align: center;">
+			<p style="scrollbar-width: thin; margin: 0px 0px 12px; font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: rgb(220, 38, 38);">&nbsp;</p>
+
+			<h1 class="h1" style="scrollbar-width: thin; font-size: 28px; line-height: 36px; margin: 0px; font-family: Arial, Helvetica, sans-serif; font-weight: bold; color: rgb(17, 24, 39);"><span style="scrollbar-width: thin; color: rgb(220, 38, 38);">Your {{billing_cycle}} renewal of {{amount}} didn&#39;t go through.</span></h1>
+			</td>
+		</tr>
+		<tr style="scrollbar-width: thin;">
+			<td align="center" class="px" style="scrollbar-width: thin; padding: 16px 40px 0px; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 26px; color: rgb(55, 65, 81); text-align: center;">
+			<p style="scrollbar-width: thin; margin: 0px;">On {{failed_date}}, {{payment_gateway}} tried to charge your card ending in<span> </span><strong style="scrollbar-width: thin;">{{card_last4}}</strong><span> </span>for<span> </span><strong style="scrollbar-width: thin;">{{store_url}}</strong>, but the payment failed due to<span> </span><strong style="scrollbar-width: thin; color: rgb(220, 38, 38);">{{failure_reason}}</strong>. Your subscription is still active and {{payment_gateway}} will try again. Please make sure your card is active and has sufficient funds available.</p>
+			</td>
+		</tr>
+		<tr style="scrollbar-width: thin;">
+			<td class="px" style="scrollbar-width: thin; padding: 28px 40px 0px;">
+			<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="scrollbar-width: thin; border-collapse: collapse; background-color: rgb(249, 250, 251); border: 1px solid rgb(229, 231, 235); border-radius: 10px;" width="100%">
+				<tbody style="scrollbar-width: thin;">
+					<tr style="scrollbar-width: thin;">
+						<td style="scrollbar-width: thin; padding: 18px 22px 0px; font-family: Arial, Helvetica, sans-serif;">
+						<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="scrollbar-width: thin; border-collapse: collapse; background-color: rgb(255, 255, 255); border: 1px solid rgb(229, 231, 235); border-radius: 8px;" width="100%">
+							<tbody style="scrollbar-width: thin;">
+								<tr style="scrollbar-width: thin;">
+									<td style="scrollbar-width: thin; padding: 12px 14px;">
+									<p style="scrollbar-width: thin; margin: 0px; font-size: 11px; color: rgb(107, 114, 128); text-transform: uppercase; letter-spacing: 0.5px;">CHARGED VIA {{PAYMENT_GATEWAY}}</p>
+
+									<p style="scrollbar-width: thin; margin: 3px 0px 0px; font-size: 14px; font-weight: bold; color: rgb(17, 24, 39);">{{payment_method_label}}</p>
+									</td>
+									<td align="right" style="scrollbar-width: thin; padding: 12px 14px;"><span style="scrollbar-width: thin; display: inline-block; background-color: rgb(254, 226, 226); color: rgb(185, 28, 28); font-size: 11px; font-weight: bold; padding: 4px 10px; border-radius: 10px;">✕ Declined</span></td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+					<tr style="scrollbar-width: thin;">
+						<td style="scrollbar-width: thin; padding: 16px 22px 4px; font-family: Arial, Helvetica, sans-serif;">
+						<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="scrollbar-width: thin; border-collapse: collapse;" width="100%">
+							<tbody style="scrollbar-width: thin;">
+								<tr style="scrollbar-width: thin;">
+									<td style="scrollbar-width: thin; padding: 0px 0px 9px; color: rgb(107, 114, 128);">Store</td>
+									<td align="right" style="scrollbar-width: thin; padding: 0px 0px 9px; font-weight: bold; color: rgb(17, 24, 39);"><a href="https://{{store_url}}/" style="scrollbar-width: thin; text-decoration: none; color: rgb(79, 70, 229);">{{store_url}}</a></td>
+								</tr>
+								<tr style="scrollbar-width: thin;">
+									<td style="scrollbar-width: thin; padding: 0px 0px 9px; color: rgb(107, 114, 128);">Subscription ID</td>
+									<td align="right" color:="" courier="" style="scrollbar-width: thin; padding: 0px 0px 9px; font-family: ">{{subscription_id}}</td>
+								</tr>
+								<tr style="scrollbar-width: thin;">
+									<td style="scrollbar-width: thin; padding: 0px 0px 9px; color: rgb(107, 114, 128);">Plan</td>
+									<td align="right" style="scrollbar-width: thin; padding: 0px 0px 9px; color: rgb(17, 24, 39);">{{plan_name}} &middot; {{billing_cycle_label}}</td>
+								</tr>
+								<tr style="scrollbar-width: thin;">
+									<td style="scrollbar-width: thin; padding: 0px 0px 18px; color: rgb(107, 114, 128);">Amount due</td>
+									<td align="right" style="scrollbar-width: thin; padding: 0px 0px 18px; font-weight: bold; color: rgb(17, 24, 39);">{{amount}}</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</td>
+		</tr>
+		<tr style="scrollbar-width: thin;">
+			<td align="center" class="px btn" style="scrollbar-width: thin; padding: 32px 40px 8px;"><a href="https://www.claudeusercontent.com/%7B%7Bupdate_payment_url%7D%7D" style="scrollbar-width: thin; text-decoration: none; display: inline-block; background-color: rgb(79, 70, 229); color: rgb(255, 255, 255); font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; line-height: 50px; padding: 0px 32px; border-radius: 8px;" target="_blank">Update payment method &rarr;</a>
+			<p style="scrollbar-width: thin; margin: 12px 0px 0px; font-family: Arial, Helvetica, sans-serif; color: rgb(107, 114, 128);"><a href="https://www.claudeusercontent.com/%7B%7Bupdate_payment_url%7D%7D" style="scrollbar-width: thin; color: rgb(79, 70, 229); display: block !important;" target="_blank">Click here</a>to update your card details or make a one-time payment.</p>
+			</td>
+		</tr>
+		<tr style="scrollbar-width: thin;">
+			<td class="px" style="scrollbar-width: thin; padding: 28px 40px 36px; font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 24px; color: rgb(55, 65, 81);">
+			<p style="scrollbar-width: thin; margin: 0px 0px 12px;">Questions about this payment? Reply to this email with your subscription ID and our billing team will help.</p>
+
+			<p style="scrollbar-width: thin; margin: 0px;">&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
